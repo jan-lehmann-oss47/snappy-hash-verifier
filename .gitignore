@@ -1,0 +1,12 @@
+# jan-lehmann-oss47 local ignores (17dd40)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+coverage.xml
+.coverage
+.mypy_cache/
