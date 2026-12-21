@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snappy-hash-verifier"
+version = "0.3.1"
+description = "Lightweight Python CLI utility (17dd40) for hash verifier with clean stdout formatting."
+authors = [{ name = "jan-lehmann-oss47" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "BSD-3-Clause" }
+dependencies = []
+
+[project.scripts]
+hash-verifier = "hash_verifier.cli:main"
